@@ -1,0 +1,147 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f4f6f8;
+  color: #222;
+  line-height: 1.6;
+}
+
+.header {
+  background: #174a73;
+  color: white;
+  padding: 18px 8%;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.navbar ul {
+  list-style: none;
+  display: flex;
+  gap: 18px;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.hero {
+  min-height: 350px;
+  display: flex;
+  align-items: center;
+  padding: 60px 8%;
+  background: linear-gradient(135deg, #e8f3ff, #ffffff);
+}
+
+.hero h2 {
+  max-width: 850px;
+  font-size: 36px;
+  color: #174a73;
+  margin-bottom: 18px;
+}
+
+.hero p {
+  max-width: 760px;
+  margin-bottom: 24px;
+}
+
+.btn {
+  display: inline-block;
+  background: #174a73;
+  color: white;
+  padding: 12px 20px;
+  border-radius: 8px;
+  text-decoration: none;
+}
+
+.section {
+  padding: 45px 8%;
+}
+
+.section h2 {
+  color: #174a73;
+  margin-bottom: 18px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.card,
+.requirement-item,
+figure {
+  background: white;
+  border-radius: 12px;
+  padding: 22px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.card h3 {
+  color: #174a73;
+  margin-bottom: 10px;
+}
+
+.requirements {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+}
+
+.requirement-item strong {
+  color: #174a73;
+}
+
+.diagram-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+figure img {
+  width: 100%;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+}
+
+figcaption {
+  text-align: center;
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+.footer {
+  text-align: center;
+  background: #174a73;
+  color: white;
+  padding: 18px;
+}
+
+@media (max-width: 800px) {
+  .navbar,
+  .navbar ul {
+    flex-direction: column;
+  }
+
+  .grid,
+  .requirements,
+  .diagram-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero h2 {
+    font-size: 28px;
+  }
+}

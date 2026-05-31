@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sistema Web para Supermarket</title>
+  <link rel="stylesheet" href="src/css/styles.css" />
+</head>
+<body>
+  <header class="header">
+    <nav class="navbar">
+      <h1>Supermarket Web</h1>
+      <ul>
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#objetivo">Objetivo</a></li>
+        <li><a href="#requisitos">Requisitos</a></li>
+        <li><a href="#diagramas">Diagramas</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="inicio" class="hero">
+      <div>
+        <h2>Sistema Web para Gestión de Pedidos y Ventas de un Supermarket</h2>
+        <p>
+          Proyecto académico desarrollado para aplicar el proceso de levantamiento,
+          clasificación y validación de requisitos de software.
+        </p>
+        <a class="btn" href="docs/Informe_Requisitos_Supermarket.docx">Ver informe</a>
+      </div>
+    </section>
+
+    <section id="objetivo" class="section">
+      <h2>Objetivo del proyecto</h2>
+      <p>
+        Diseñar una plataforma web que permita a los clientes consultar productos,
+        realizar pedidos en línea y recibir confirmación de compra, apoyando además
+        la gestión administrativa del supermercado.
+      </p>
+    </section>
+
+    <section class="section grid">
+      <article class="card">
+        <h3>Problema identificado</h3>
+        <p>
+          El supermarket maneja pedidos de forma presencial o por mensajes, lo que
+          puede generar errores, demoras y falta de control sobre inventario y ventas.
+        </p>
+      </article>
+      <article class="card">
+        <h3>Alcance inicial</h3>
+        <p>
+          Incluye catálogo de productos, registro de clientes, carrito de compras,
+          pedidos en línea, reportes básicos y panel administrativo.
+        </p>
+      </article>
+      <article class="card">
+        <h3>Stakeholders</h3>
+        <p>
+          Gerente del supermercado, contabilidad, clientes, cajeros, administrador
+          de inventario, propietario o socio financiero y proveedores externos.
+        </p>
+      </article>
+    </section>
+
+    <section id="requisitos" class="section">
+      <h2>Requisitos principales</h2>
+      <div id="lista-requisitos" class="requirements"></div>
+    </section>
+
+    <section id="diagramas" class="section">
+      <h2>Diagramas del proyecto</h2>
+      <div class="diagram-grid">
+        <figure>
+          <img src="src/img/mapa_stakeholders.png" alt="Mapa de stakeholders del supermarket" />
+          <figcaption>Mapa de stakeholders</figcaption>
+        </figure>
+        <figure>
+          <img src="src/img/diagrama_casos_uso_cliente.png" alt="Diagrama de casos de uso del cliente" />
+          <figcaption>Casos de uso del cliente</figcaption>
+        </figure>
+        <figure>
+          <img src="src/img/diagrama_casos_uso_admin.png" alt="Diagrama de casos de uso del administrador" />
+          <figcaption>Casos de uso del administrador</figcaption>
+        </figure>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Taller Práctico 2 - Requisitos de Software - Supermarket</p>
+  </footer>
+
+  <script src="src/js/app.js"></script>
+</body>
+</html>
